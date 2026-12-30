@@ -1,0 +1,1105 @@
+# Ravenfield-Rus. English<TAB>Russian. \n, \r, \t, \\ are escapes.
+Loading menu...	Загрузка меню...
+Instant Action	Быстрый бой
+Campaigns	Кампании
+Map Editor	Редактор карт
+Options	Настройки
+Quit	Выход
+Quit game	Выйти из игры
+Quit to menu	Выйти в меню
+Main menu	Главное меню
+Exit	Выход
+Exit game	Выйти из игры
+Exit to menu	Выйти в меню
+Back	Назад
+Close	Закрыть
+Continue	Продолжить
+Start	Начать
+Start new	Начать новую
+Play	Играть
+New	Новый
+No	Нет
+Yes	Да
+OK	ОК
+Cancel	Отмена
+Save	Сохранить
+Load	Загрузить
+Delete	Удалить
+Rename	Переименовать
+Create	Создать
+Create new	Создать новое
+Edit	Изменить
+Reset	Сбросить
+Apply	Применить
+Select	Выбрать
+Selected	Выбрано
+Open	Открыть
+Refresh	Обновить
+Restart	Начать заново
+Resume	Продолжить
+Skip	Пропустить
+Help	Помощь
+Confirm	Подтвердить
+Enabled	Включено
+Disabled	Отключено
+Disable	Отключить
+On	Вкл.
+Off	Выкл.
+Default	По умолчанию
+Default (modified)	По умолчанию (изменено)
+None	Нет
+(none)	(нет)
+All	Все
+Normal	Обычный
+Easy	Лёгкий
+Hard	Сложный
+Low	Низкий
+Medium	Средний
+High	Высокий
+High (Recommended)	Высокий (рекомендуется)
+Ultra	Ультра
+Reduced	Сниженный
+Increased	Повышенный
+Fastest	Самая низкая
+Fast	Низкая
+Good	Хорошая
+Beautiful	Высокая
+Fantastic	Максимальная
+Simple	Простая
+Short	Короткая
+Long	Долгая
+Epic	Эпическая
+Tiny	Крошечный
+Small	Малый
+Large	Большой
+Full	Полный
+Balance	Баланс
+Difficulty	Сложность
+Game	Игра
+Game configuration	Настройки игры
+Game config	Конфигурация игры
+Game length	Длительность боя
+Game mode	Режим игры
+Game modes	Режимы игры
+New game mode	Новый режим игры
+Configure game	Настроить игру
+Save game config	Сохранить настройки игры
+Save game configuration	Сохранить конфигурацию игры
+Save configurations	Сохранить конфигурации
+Save as new	Сохранить как новую
+Override save	Перезаписать
+Load save	Загрузить сохранение
+Saved configs	Сохранённые конфигурации
+Save Name	Имя сохранения
+File name	Имя файла
+Beta branch info	О бета-версии
+Early Access Build	Ранний доступ
+Roadmap	План разработки
+Version info	Информация о версии
+Build info	Информация о сборке
+Mods	Моды
+Browse workshop	Мастерская Steam
+Find more mods here!	Больше модов здесь!
+Reload mod content	Перезагрузить моды
+Loading custom content	Загрузка модов
+Loading file	Загрузка файла
+Error loading content	Ошибка загрузки контента
+Some content could not be loaded:	Не удалось загрузить часть контента:
+Ravenfield is not connected to Steam - No Steam Workshop mods available	Ravenfield не подключён к Steam. Моды из мастерской недоступны.
+Warning: mod content loaded	Внимание: загружены моды
+Mod description	Описание мода
+Mod Title	Название мода
+Official	Официальные
+Unknown mod	Неизвестный мод
+Filter	Фильтр
+Filter by author	Фильтр по автору
+Filter by creator	Фильтр по создателю
+Filter by mod	Фильтр по моду
+Clear filters	Сбросить фильтры
+Show all	Показать всё
+Search...	Поиск...
+Search Results	Результаты поиска
+​Search Results	Результаты поиска
+Description	Описание
+Map name	Название карты
+Maps	Карты
+Campaign maps	Карты кампании
+Map pool select	Выбор набора карт
+Select Campaign	Выбор кампании
+Scripted mission	Сценарная миссия
+Scripted	Сценарий
+Continue from save:	Продолжить с сохранения:
+No campaigns found with these filters :(\n\nYou can find and download more on Steam Workshop!	Кампании с такими параметрами не найдены :(\n\nДругие кампании можно скачать в мастерской Steam!
+No game modes found with these filters :(\n\nYou can find and download more on Steam Workshop!	Режимы игры с такими параметрами не найдены :(\n\nДругие режимы можно скачать в мастерской Steam!
+No maps found with these filters :(\n\nYou can find and download maps on Steam Workshop!	Карты с такими параметрами не найдены :(\n\nКарты можно скачать в мастерской Steam!
+No mutators found with these filters :(\n\nYou can find and download more on Steam Workshop!	Mutators с такими параметрами не найдены :(\n\nДругие Mutators можно скачать в мастерской Steam!
+No skins found with these filters :(\n\nYou can find and download more on Steam Workshop!	Облики с такими параметрами не найдены :(\n\nДругие облики можно скачать в мастерской Steam!
+No vehicles found with these filters :(\n\nYou can find and download more on Steam Workshop!	Техника с такими параметрами не найдена :(\n\nДругую технику можно скачать в мастерской Steam!
+No weapons found with these filters :(\n\nYou can find and download more on Steam Workshop!	Оружие с такими параметрами не найдено :(\n\nДругое оружие можно скачать в мастерской Steam!
+One or more subscribed mods require you to run the latest test version of the game, which is available on the beta branch. These mods will not work as intended unless you switch to the beta branch.\n\nThe beta branch is available to anyone, but may be way more buggy than the stable branch (believe it or not!). Please click the button below for information on how to switch to the beta branch.	Один или несколько установленных модов требуют последней тестовой версии игры, доступной в бета-ветке. Без перехода на бета-ветку эти моды могут работать некорректно.\n\nБета-ветка доступна всем, но в ней может быть гораздо больше ошибок, чем в стабильной версии. Нажмите кнопку ниже, чтобы узнать, как перейти на бета-ветку.
+This build is for testing custom vehicles - this feature is still a work in progress and may be buggy!\n\nPLEASE NOTE: To use modded vehicles, click the Vehicle Switch button in the Instant Action menu, then load an installed vehicle mod preset!\n\nYou can always switch to the game's stable branch for a less buggy experience!\n\nThank you!	Эта сборка предназначена для тестирования модифицированной техники. Функция ещё разрабатывается и может содержать ошибки!\n\nВНИМАНИЕ: чтобы использовать технику из модов, нажмите кнопку смены техники в меню быстрого боя, затем загрузите набор установленного мода!\n\nВы всегда можете вернуться к стабильной версии игры.\n\nСпасибо!
+Eagle	Орёл
+Raven	Ворон
+Team Eagle	Команда Орлов
+Team Raven	Команда Воронов
+Edit Eagle	Настроить Орлов
+Edit Raven	Настроить Воронов
+Edit Eagle team	Настроить команду Орлов
+Edit Raven team	Настроить команду Воронов
+Team	Команда
+Team name	Название команды
+Team config	Конфигурация команды
+Team configuration	Настройки команды
+Player team	Команда игрока
+Player only	Только игрок
+Spectator	Наблюдатель
+Total bots	Всего ботов
+Bot amount: Eagle	Число ботов: Орлы
+Bot amount: Raven	Число ботов: Вороны
+Respawn time	Время возрождения
+Night	Ночь
+Night vision	Ночное видение
+Configure flags	Настройка флагов
+Switch team	Сменить команду
+Copy to other team	Копировать другой команде
+Copied to \nother team	Скопировано\nдругой команде
+Link to team configs	Связать с настройками команд
+Linked to game config	Связано с настройками игры
+Save the game config to link team	Сохраните настройки игры для привязки команды
+Save or load active team configs to use	Сохраните или загрузите настройки активной команды
+Default teams cannot be linked to game config\n\nEdit team to create link	Стандартные команды нельзя связать с настройками игры.\n\nИзмените команду для создания связи.
+Team has unsaved changes!	Есть несохранённые изменения команды!
+This team has unsaved changes.	У команды есть несохранённые изменения.
+This game config has unsaved changes	В настройках игры есть несохранённые изменения
+This team is part of a game config. Saving the team will change the associated game config	Команда входит в конфигурацию игры. Сохранение команды изменит связанную конфигурацию.
+A configuration with this name already exists, do you want to override this save?	Конфигурация с таким именем уже существует. Перезаписать её?
+You're about to delete a save file.	Вы собираетесь удалить файл сохранения.
+Save team	Сохранить команду
+Skin	Облик
+Skins	Облики
+Skin Select	Выбор облика
+Load Skin	Загрузить облик
+Vehicles	Техника
+Vehicle	Техника
+Vehicle Select	Выбор техники
+Vehicle slot:	Слот техники:
+Load Vehicles	Загрузить технику
+All vehicles	Вся техника
+All vehicle types	Все типы техники
+Weapons	Оружие
+Weapon	Оружие
+Weapon Select	Выбор оружия
+Weapon slot:	Слот оружия:
+Load Weapons	Загрузить оружие
+All weapons	Всё оружие
+Mutators	Mutators
+Mutator config	Настройки Mutator
+Paint all	Окрасить всё
+Paint all in tag	Окрасить всю категорию
+Toggle all	Переключить всё
+Switch Team\nLoad Specific	Сменить команду\nЗагрузить отдельные
+Switch Team\nSwitch Slot\nPaint \nExtra Options\nCopy to Other Team\nChange Paint Option\nPaint All	Сменить команду\nСменить слот\nОкраска\nДоп. параметры\nКопировать другой команде\nИзменить окраску\nОкрасить всё
+Tab / Scroll\nRMB on Load Team	Tab / колёсико\nПКМ на загрузке команды
+Tab\nA/D or </>\nLMB + Drag \nRMB on Image\nRMB on "Switch Team"\n1-4\nShift + 1-4	Tab\nA/D или </>\nЛКМ + перетаскивание\nПКМ по изображению\nПКМ на смене команды\n1–4\nShift + 1–4
+Main	Общее
+Config	Настр.
+Header	Заголовок
+Footer	Нижняя панель
+Type	Тип
+UP/DOWN	Вверх/вниз
+LEFT/RIGHT	Влево/вправо
+ZOOM	Приближение
+Press any button	Нажмите любую кнопку
+Press a button	Нажмите кнопку
+Battle	Сражение
+Domination	Доминирование
+Point Match	Бой за очки
+Skirmish	Стычка
+Spec Ops	Спецоперация
+Haunted	Нашествие
+Endless Instant Action	Бесконечный быстрый бой
+Face off on the battlefield	Сразитесь на поле боя
+Temple	Храм
+Canyon	Каньон
+River	Река
+Video	Видео
+Audio	Звук
+Input	Управление
+System	Система
+Settings	Настройки
+Quality Level	Качество графики
+Resolution	Разрешение
+Full Screen	Полноэкранный режим
+Field Of View	Угол обзора
+FOV	Угол обзора
+Draw Distance	Дальность прорисовки
+Terrain Quality	Качество ландшафта
+Vegetation Density	Плотность растительности
+Vegetation Draw Distance	Дальность отрисовки растений
+Anti Aliasing	Сглаживание
+V Sync	Вертикальная синхронизация
+Post Processing	Постобработка
+Post Processing Preset	Набор постобработки
+High Dynamic Range	Расширенный динамический диапазон
+Ambient Occlusion	Фоновое затенение
+Bloom	Свечение
+Color Correction	Цветокоррекция
+Weather Effects	Погодные эффекты
+Cloth Physics	Физика ткани
+Muzzle Flash Light	Свет от выстрела
+Blood Splats	Брызги крови
+Decals Only	Только следы
+Impacts Only	Только попадания
+Max Audio Sources	Макс. источников звука
+SFX Volume	Громкость эффектов
+Music Volume	Громкость музыки
+Music Sting Volume	Громкость заставок
+Audio Output Mix	Формат вывода звука
+Stereo	Стерео
+Surrond 4	Объёмный 4.0
+Surrond 5	Объёмный 5.0
+Surrond 5.1	Объёмный 5.1
+Surrond 7.1	Объёмный 7.1
+The game must be restarted for Audio changes to take effect!	Для применения настроек звука перезапустите игру!
+Some settings can only be changed in the main menu!	Некоторые настройки доступны только в главном меню!
+Options applied!	Настройки применены!
+Hitmarkers	Метки попаданий
+Kill Indicators	Индикаторы убийств
+Show Control Hints	Показывать подсказки управления
+Auto Reload	Автоперезарядка
+Auto Load Vehicle Mod	Автозагрузка модов техники
+Bot Names	Имена ботов
+Steam Friends	Друзья Steam
+Custom	Пользовательские
+To change names, edit the botnames.txt file found in	Для изменения имён отредактируйте файл botnames.txt в
+Allow Joystick Binds	Разрешить привязку джойстика
+Mouse Sensitivity	Чувствительность мыши
+Sniper Multiplier	Множитель снайперского прицела
+Joystick Deadzone	Мёртвая зона джойстика
+Plane Sensitivity	Чувствительность самолёта
+Heli Sensitivity	Чувствительность вертолёта
+Keyboard	Клавиатура
+Keyboard (Old flight controls)	Клавиатура (старое управление полётом)
+Xbox Controller	Геймпад Xbox
+Steam Controller	Геймпад Steam
+Overwrite binds with...	Заменить раскладку на...
+Move Front/Back	Движение вперёд/назад
+Move Left/Right	Движение влево/вправо
+Aim Left/Right	Прицел влево/вправо
+Aim Up/Down	Прицел вверх/вниз
+Aim Down Sights	Прицеливание
+Fire	Стрельба
+Jump	Прыжок
+Crouch	Присесть
+Prone	Лечь
+Sprint	Бег
+Lean Left/Right	Наклон влево/вправо
+Use	Использовать
+Kick	Удар ногой
+Reload	Перезарядка
+Next Weapon	Следующее оружие
+Previous Weapon	Предыдущее оружие
+Next Scope / Zero Up	Следующий прицел / поправка вверх
+Previous Scope / Zero Down	Предыдущий прицел / поправка вниз
+Scope Scroll Modifier	Модификатор смены прицела
+Toggle Aim	Переключение прицеливания
+Toggle Crouch	Переключение приседания
+Toggle Sprint	Переключение бега
+Toggle Night Vision	Переключение ночного видения
+Toggle Console	Открыть консоль
+Open Loadout	Открыть снаряжение
+View Scoreboard	Таблица счёта
+View Map	Карта
+Slow Motion	Замедление времени
+Squad Orders	Приказы отряду
+Open Squad Leader Kit	Набор командира отряда
+Car+Boat Forward/Reverse	Машина/лодка: движение вперёд/назад
+Car+Boat Left/Right	Машина/лодка: поворот
+Heli Pitch Forward/Back	Вертолёт: тангаж
+Heli Roll Left/Right	Вертолёт: крен
+Heli Throttle Up/Down	Вертолёт: тяга вверх/вниз
+Heli Turn Left/Right	Вертолёт: рыскание
+Heli Auto Hover	Автозависание вертолёта
+Plane Pitch Forward/Back	Самолёт: тангаж
+Plane Roll Left/Right	Самолёт: крен
+Plane Throttle Up/Down	Самолёт: тяга
+Plane Turn Left/Right	Самолёт: рыскание
+Vehicle Camera	Камера техники
+Vehicle Countermeasures	Средства противодействия
+Vehicle Seat 1	Место в технике 1
+Vehicle Seat 2	Место в технике 2
+Vehicle Seat 3	Место в технике 3
+Vehicle Seat 4	Место в технике 4
+Vehicle Seat 5	Место в технике 5
+Vehicle Seat 6	Место в технике 6
+Vehicle Seat 7	Место в технике 7
+Weapon 1	Оружие 1
+Weapon 2	Оружие 2
+Weapon 3	Оружие 3
+Weapon 4	Оружие 4
+Weapon 5	Оружие 5
+Primary	Основное
+Secondary	Дополнительное
+Gear	Снаряжение
+Gear 1	Снаряжение 1
+Gear 2	Снаряжение 2
+Gear 3	Снаряжение 3
+Nothing	Пусто
+Assault	Штурмовое
+Marksman	Снайперское
+Marksman rifle\ncommon	Марксманская винтовка\nОбычная
+Close Quarters	Ближний бой
+Support	Поддержка
+Stealth	Скрытное
+Handguns	Пистолеты
+PDW	ПП
+Grenades	Гранаты
+Anti Armor	Противотанковое
+Equipment	Снаряжение
+Common	Обычное
+Untagged	Без категории
+Assault Weapons	Штурмовое оружие
+Anti-tank Weapons	Противотанковое оружие
+Special Weapons	Особое оружие
+Utility Weapons	Вспомогательное оружие
+Special	Особое
+Utility	Вспомогательное
+Anti-tank	Противотанковое
+Ground Vehicles	Наземная техника
+Naval Vehicles	Водная техника
+Aerial Vehicles	Авиация
+Ground	Наземные
+Naval	Водные
+Aerial	Воздушные
+Air	Воздух
+Land	Суша
+Car	Автомобиль
+Car MG	Автомобиль с пулемётом
+Quadbike	Квадроцикл
+Tank	Танк
+APC	БТР
+Attack Heli	Ударный вертолёт
+Transport Heli	Транспортный вертолёт
+Transport Helicopter	Транспортный вертолёт
+Attack Plane	Штурмовик
+Bomber Plane	Бомбардировщик
+Attack Boat	Боевой катер
+Transport Boat	Транспортный катер
+MG Turret	Пулемётная турель
+Anti Tank Turret	Противотанковая турель
+Anti Air Turret	Зенитная турель
+Loadout	Снаряжение
+Deploy	В бой
+Respawn	Возродиться
+Change Loadout	Сменить снаряжение
+Spawning in	Возрождение через
+Spawn	Возродиться
+Enter vehicle	Сесть в технику
+Fire Mode	Режим стрельбы
+Automatic	Автоматический
+Change Fire Mode	Сменить режим стрельбы
+Change Scope	Сменить прицел
+Move Missile Target	Переместить цель ракеты
+Hold Button + Scroll to change sight	Удерживайте кнопку и прокрутите колёсико для смены прицела
+Smoke	Дым
+Speed	Скорость
+SPD	Скор.
+RDY	Готов
+RNG	Дальн.
+WAIT	Ждите
+HE SHELL	ОФ снаряд
+HEAT SHELL	Кум. снаряд
+.337 MG	Пулемёт .337
+R.RATE	Скор. крена
+H-SPD	Гор. скор.
+V-SPD	Верт. скор.
+ALT	Высота
+BRAKE	Тормоз
+Reverse	Назад
+Gears	Передачи
+Auto hover	Автозависание
+Flare RDY	ЛТЦ готовы
+Flare WAIT	ЛТЦ не готовы
+Missile lock	Захват ракетой
+! MISSILE LOCK !	! ЗАХВАТ РАКЕТОЙ !
+! TGT WARNING !	! ЦЕЛЬ ОБНАРУЖЕНА !
+Track warning	Предупреждение о захвате
+Issue order	Отдать приказ
+Attack	Атаковать
+Attack point	Атаковать точку
+Attack soldier	Атаковать бойца
+Defend point	Защищать точку
+Move to	Двигаться к
+Go to	Двигаться к
+Regroup	Собраться
+No order	Нет приказа
+Squad - follow	Отряд — за мной
+Squad - go to	Отряд — двигаться
+Squad - hold	Отряд — держать позицию
+Battle plan	План боя
+Always follow plan	Всегда следовать плану
+Objectives	Задачи
+Victory	Победа
+Defeat	Поражение
+Raven victory	Победа Воронов
+Eagle victory	Победа Орлов
+Eagle Win	Орлы победили
+Raven Win	Вороны победили
+You died	Вы погибли
+Killed	Убит
+Killed by	Убит игроком
+Kills	Убийства
+Deaths	Смерти
+Score	Очки
+Player name	Имя игрока
+Result	Результат
+End game	Завершить игру
+Start game	Начать игру
+Are you sure you want to\nquit this game?	Вы уверены, что хотите\nвыйти из игры?
+Forces lost	Потеряно сил
+Remaining Armies	Оставшиеся армии
+Reinforcements	Подкрепления
+Reinforcements:	Подкрепления:
+Win	Победа
+Win Game	Победить
+Lose Game	Проиграть
+Loading	Загрузка
+Finding Map	Поиск карты
+Loading...	Загрузка...
+Neutralize Comm. Officer	Устранить офицера связи
+Neutralize Patrol	Устранить патруль
+Neutralize Boat Patrol	Устранить патрульный катер
+Neutralize Vehicle Patrol	Устранить патруль техники
+Neutralize Infantry Patrol	Устранить пехотный патруль
+Plant Timed Explosive (30s)	Установить заряд с таймером (30 с)
+Incoming\ntransmission\nfrom HQ	Входящее\nсообщение\nиз штаба
+Advisor	Советник
+Battle Advantage	Преимущество в бою
+Campaign results	Результаты кампании
+Campaign debug	Отладка кампании
+Combat	Бой
+Combat log	Журнал боя
+Combat cards	Боевые карты
+World cards	Карты мира
+Strategy cards	Стратегические карты
+Strategy	Стратегия
+Command	Командование
+Turn Log	Журнал ходов
+End turn	Завершить ход
+Your turn	Ваш ход
+Pick your battle	Выберите сражение
+Attacking island	Атака острова
+Deployment	Развёртывание
+Deployable vehicles	Доступная техника
+New vehicle	Новая техника
+Equipment drop	Сброс снаряжения
+Move	Переместить
+Fight	Сражаться
+Auto battle	Автобой
+Auto resolve	Авторасчёт
+Surrender	Сдаться
+Commit	Подтвердить
+Recruit	Нанять
+Recruits:	Новобранцы:
+Remove Units	Удалить войска
+Shop	Магазин
+Buy	Купить
+Sold out	Распродано
+Cost	Стоимость
+Bonus loot	Бонусная добыча
+Total earnings	Всего заработано
+Cash\nback!	Возврат\nсредств!
+Cards	Карты
+Add Card	Добавить карту
+Reroll	Обновить
+Unlock	Разблокировать
+Unlock aerial	Открыть авиацию
+Unlock Anti tank	Открыть противотанковое
+Unlock Assault	Открыть штурмовое
+Unlock ground	Открыть наземную технику
+Unlock Naval	Открыть водную технику
+Unlock Special	Открыть особое
+Unlock Utility	Открыть вспомогательное
+Save progress	Сохранить прогресс
+Move your troops, from one space, an additional space.	Переместите войска ещё на одну клетку.
+Cutscene missing!!!\n(Don't worry, it just hasn't been added yet!)	Видеоролик отсутствует!\n(Не волнуйтесь, его ещё не добавили.)
+Editor	Редактор
+Back to editor	Назад в редактор
+Generate	Создать
+Generate map	Создать карту
+Load map	Загрузить карту
+Load Preset	Загрузить набор
+Load an existing map or create something new!	Загрузите существующую карту или создайте новую!
+Map Size	Размер карты
+Biome	Биом
+Decorator	Декорации
+Water Level	Уровень воды
+Water	Вода
+Terrain	Ландшафт
+Terrain Tool	Инструменты ландшафта
+Map details	Сведения о карте
+Level details	Сведения об уровне
+Level info	Информация об уровне
+Level Name	Название уровня
+Your level name	Название вашего уровня
+Enter a memorable name for this level...	Введите запоминающееся название уровня...
+Hierarchy	Иерархия
+Game objects	Объекты
+Prefabs	Префабы
+Assets	Ресурсы
+Asset Browser	Браузер ресурсов
+Built-in Types	Встроенные типы
+Capture Point	Точка захвата
+Spawn Point	Точка появления
+Vehicle Spawn	Точка появления техники
+Vehicle Spawns:	Точки появления техники:
+Turret Spawn	Точка появления турели
+Avoidance Box	Зона обхода
+Properties	Свойства
+Position	Положение
+Rotation	Поворот
+Scale	Масштаб
+Name	Имя
+Display Name	Отображаемое имя
+Model	Модель
+Material	Материал
+Materials	Материалы
+Material Properties	Свойства материала
+Main Texture	Основная текстура
+Normal Texture	Карта нормалей
+Texture Name	Название текстуры
+Select an item	Выберите элемент
+Item name	Название предмета
+Subcategory	Подкатегория
+Layers	Слои
+Add	Добавить
+Remove	Удалить
+Add layer	Добавить слой
+Remove layer	Удалить слой
+Remove material	Удалить материал
+New layer	Новый слой
+Enter a new material name	Введите имя нового материала
+Color	Цвет
+Color picker	Выбор цвета
+Red	Красный
+Green	Зелёный
+Blue	Синий
+Alpha	Прозрачность
+HEX	HEX
+Brush intensity	Интенсивность кисти
+Brush size	Размер кисти
+Snap to Grid Size	Шаг сетки
+Global	Глобально
+Local	Локально
+Center	По центру
+Center objects	Центрировать объекты
+Center terrain	Центрировать ландшафт
+Place	Разместить
+Rotate	Повернуть
+Teleport	Телепортировать
+Raise	Поднять
+Flatten	Выровнять
+Smooth	Сгладить
+Auto-paint	Автоокраска
+Neighbours	Соседние точки
+One way	Односторонний
+Nav-mesh	Навигационная сетка
+Save pathfinding graph	Сохранить граф навигации
+Show autosaves	Показать автосохранения
+Autosave Interval (0 = disable)	Интервал автосохранения (0 — отключить)
+Last Saved:	Последнее сохранение:
+Metadata Editor	Редактор метаданных
+Adjust the minimap camera here.	Настройте камеру мини-карты здесь.
+Select camera	Выбрать камеру
+Select the scenery camera in the hierarchy.	Выберите камеру окружения в иерархии.
+Preview image	Изображение предпросмотра
+Photo	Фото
+Press space to take photo	Нажмите пробел для снимка
+Describe your level (blank fields are not updated)	Опишите уровень (пустые поля не обновляются)
+Describe what makes this level unique...	Расскажите, чем уникален этот уровень...
+Describe any changes you've made to the level...	Опишите изменения уровня...
+Title	Заголовок
+Changelog (optional)	Список изменений (необязательно)
+Save & upload	Сохранить и загрузить
+Upload to workshop	Загрузить в мастерскую
+Upload to	Загрузить в
+Steam Workshop Uploader	Загрузка в мастерскую Steam
+Create a new Workshop item or update an old	Создайте новый предмет мастерской или обновите старый
+Upload this level to the Steam Workshop	Загрузить уровень в мастерскую Steam
+Publish	Опубликовать
+Make public	Сделать общедоступным
+Open item's workshop page	Открыть страницу в мастерской
+Not connected to Steam	Нет подключения к Steam
+Connect	Подключиться
+Make sure Steam is running on your computer	Убедитесь, что Steam запущен
+Step 1. Validate	Шаг 1. Проверка
+Step 2. Connect to Steam	Шаг 2. Подключение к Steam
+Step 3. Create or select a Workshop item	Шаг 3. Создание или выбор предмета мастерской
+Step 4. Enter item details	Шаг 4. Ввод сведений
+Step 5. Publish to Steam Workshop	Шаг 5. Публикация в мастерской Steam
+Validate this map prior to publication	Проверьте карту перед публикацией
+By submitting this item, you agree to the workshop	Публикуя этот предмет, вы принимаете
+terms of service	условия использования мастерской
+Let's make sure there are not problems with this level	Убедимся, что у уровня нет проблем
+Number of problems: 0	Число проблем: 0
+No problems found!	Проблем не найдено!
+Please fix the following problems:	Исправьте следующие проблемы:
+This image shows up in the Workshop and on the level select screen.	Это изображение отображается в мастерской и на экране выбора уровня.
+Upload the level and publish it on the Steam Workshop. Take a moment to verify that everything is correctly entered. Blank fields are not updated (they will use their previous value if one exists on the Steam Workshop.)	Загрузите и опубликуйте уровень в мастерской Steam. Проверьте правильность введённых данных. Пустые поля не обновляются (сохраняются прежние значения, если они есть).
+The bots will move from capture point to capture point in the order set on this page.\n\nThis is also where you decide if capture points are accessable by boat and land vehicles.	Боты будут двигаться между точками захвата в порядке, заданном на этой странице.\n\nЗдесь также указывается, доступны ли точки для водной и наземной техники.
+The pathfinding graph is necessary to play the map. But it can be slow to generate. You can leave the option disabled while building your map to speed up the saving process. Remember to save with pathfinding enabled from time to time.	Граф навигации необходим для игры на карте, но его создание может занять время. Во время работы над картой эту опцию можно отключить для ускорения сохранения. Не забывайте время от времени сохранять карту с включённой навигацией.
+Some vehicle spawners are not inside the protection ring of any capture point	Некоторые точки появления техники находятся вне зоны защиты точек захвата
+Status	Статус
+Status...	Статус...
+System Message	Системное сообщение
+Error	Ошибка
+Success	Успешно
+Not found	Не найдено
+Enter a new group name	Введите новое имя группы
+Rename group	Переименовать группу
+It is not possible to rename multiple groups at once.	Невозможно переименовать несколько групп одновременно.
+Save map? Changes are lost otherwise.	Сохранить карту? Иначе изменения будут потеряны.
+Save before play	Сохранить перед игрой
+Are you sure? Any changes are lost.	Вы уверены? Все изменения будут потеряны.
+Are you sure you want to remove this layer?	Удалить этот слой?
+This layer cannot be removed.	Этот слой нельзя удалить.
+This material cannot be removed. It is used on the terrain.	Этот материал нельзя удалить. Он используется на ландшафте.
+This material is used by objects in this level. Removing it will leave these object with a missing (pink) material.\nAre you sure you want to remove this material?	Этот материал используется объектами уровня. При удалении они останутся без материала (станут розовыми).\nУдалить этот материал?
+Unable to connect to Steam	Не удалось подключиться к Steam
+Unable to create a new Steam Workshop item.	Не удалось создать предмет мастерской Steam.
+Unable to publish the Steam Workshop item.	Не удалось опубликовать предмет мастерской Steam.
+Unable to get details about local Steam Workshop items.	Не удалось получить сведения о локальных предметах мастерской Steam.
+Your level was successfully published on the Steam Workshop!\n\nPlease visit the workshop page and verify the submited values. A browser window should open automatically.	Уровень успешно опубликован в мастерской Steam!\n\nПерейдите на страницу мастерской и проверьте данные. Окно браузера откроется автоматически.
+Steamworks is not initialized.	Steamworks не инициализирован.
+Steamworks has no current item.	Не выбран предмет Steamworks.
+Has no local items.	Нет локальных предметов.
+Name is empty.	Имя не указано.
+Name contains invalid characters. Try using letters and numbers.	Имя содержит недопустимые символы. Используйте буквы и цифры.
+File path is empty. Please capture a photo and try again.	Путь к файлу пуст. Сделайте снимок и повторите попытку.
+Only PNG files are supported. Please make sure the file name ends with ".PNG".	Поддерживаются только PNG-файлы. Имя файла должно заканчиваться на ".PNG".
+File is too large. File size must be less than 1 MB.	Файл слишком большой. Размер должен быть меньше 1 МБ.
+File is not a valid PNG image. Please try with another file.	Файл не является изображением PNG. Попробуйте другой файл.
+Image resolution too low. Please use an image larger than 32x32 pixels.	Слишком низкое разрешение. Используйте изображение крупнее 32×32 пикселей.
+An error occured while preparing to publish your level. Please fix the following issue and then try again.	При подготовке публикации уровня произошла ошибка. Устраните проблему и повторите попытку.
+Night Atmosphere	Ночная атмосфера
+Day Fog Color	Дневной цвет тумана
+Day Fog Density	Дневная плотность тумана
+Day Ground Color	Дневной цвет земли
+Day Light Above	Верхний дневной свет
+Day Light Below	Нижний дневной свет
+Day Light Side	Боковой дневной свет
+Day Sky Exposure	Дневная экспозиция неба
+Day Sky Thickness	Дневная толщина атмосферы
+Day Sky Tint	Дневной оттенок неба
+Night Fog Color	Ночной цвет тумана
+Night Fog Density	Ночная плотность тумана
+Night Ground Color	Ночной цвет земли
+Night Light Above	Верхний ночной свет
+Night Light Below	Нижний ночной свет
+Night Light Side	Боковой ночной свет
+Night Sky Exposure	Ночная экспозиция неба
+Night Sky Thickness	Ночная толщина атмосферы
+Night Sky Tint	Ночной оттенок неба
+Moon Direction	Направление луны
+Moon Pitch	Высота луны
+Moon Size	Размер луны
+Moonlight Color	Цвет лунного света
+Sun Direction	Направление солнца
+Sun Pitch	Высота солнца
+Sun Size	Размер солнца
+Sunlight Color	Цвет солнечного света
+Intensity	Интенсивность
+Low Intensity	Низкая интенсивность
+Recommended Bot Count	Рекомендуемое число ботов
+Usually 40 to 60 depending on level size	Обычно 40–60, в зависимости от размера уровня
+Instant Action Info	Информация о быстром бое
+Enter number...	Введите число...
+Enter text...	Введите текст...
+Field Label	Название поля
+Button	Кнопка
+Toggle	Переключатель
+Option A	Вариант А
+Option B	Вариант Б
+Option C	Вариант В
+Text	Текст
+New Text	Новый текст
+Message	Сообщение
+Actor	Боец
+Edit Soldiers	Настроить бойцов
+Debug menu	Меню отладки
+Overlay text	Текст поверх экрана
+Ravenscript Development	Разработка Ravenscript
+Reload Scripts (Test Mode only)	Перезагрузить скрипты (только в тестовом режиме)
+Benchmark Results	Результаты испытания
+Cur FPS	Текущий FPS
+Max FPS	Макс. FPS
+Min FPS	Мин. FPS
+Mean FPS	Средний FPS
+Allocated RAM	Выделенная ОЗУ
+Virtual Cores	Логические ядра
+CPU	Процессор
+GPU	Видеокарта
+VRAM	Видеопамять
+API	API
+Keycard	Ключ-карта
+Lantern	Фонарь
+Seed pouch	Мешочек семян
+Detective badge	Значок детектива
+Tractor keys	Ключи от трактора
+This peculiar key card must lead to somewhere...\nOnly question is where to?	Эта странная ключ-карта должна что-то открывать...\nВот только что?
+A strange lantern found in the woods. Despite having no candle inside, it still emanates a warm glow.	Странный фонарь, найденный в лесу. Несмотря на отсутствие свечи, он излучает тёплый свет.
+A small seed pouch in dyed leather, held shut with a metal pin bearing some sort of emblem. If you plant the seeds in the right conditions, who knows what might grow?	Небольшой кожаный мешочек с семенами, закрытый металлической застёжкой с эмблемой. Кто знает, что вырастет, если посадить их в подходящих условиях?
+A key for some sort of vehicle. It has a key chain of a little soldier with a pitchfork. How quaint.	Ключ от какого-то транспортного средства. На брелоке маленький солдат с вилами. Как необычно.
+Your very own military detective badge!\n\nUse it to show your authority to others and make them speak, they might have some valuable info.	Ваш собственный значок военного детектива!\n\nПокажите его окружающим, чтобы заставить их говорить. Возможно, у них есть ценная информация.
+# Additional interface strings and built-in campaign descriptions
+Arcade	Аркада
+Conquest	Завоевание
+Match length	Длительность матча
+Extended	Увеличенная
+Shortened	Сокращённая
+No nights	Без ночи
+World	Мир
+Flag	Флаг
+Mute	Без звука
+Shutdown	Выйти из игры
+Highlighted	Выделено
+Pressed	Нажато
+Current tab header	Текущая вкладка
+Trigger	Триггер
+Vehicle transport	Перевозка техники
+See Help.txt	См. Help.txt
+SMAA High	SMAA (высокое)
+SMAA Medium	SMAA (среднее)
+SMAA Low	SMAA (низкое)
+Bomber - 500M	Бомбардировщик — 500 м
+Press F1 to bring up campaign debug menu	Нажмите F1 для меню отладки кампании
+HQ Radio	Штаб по радио
+Radio	Радио
+Sergeant	Сержант
+Mudskipper driver	Водитель Mudskipper
+Volleyball fan	Любитель волейбола
+Volleyball sceptic	Скептик волейбола
+Teammates	Союзники
+Mouse ScrollWheel	Колесо мыши
+Horizontal Joy	Горизонтальная ось джойстика
+Vertical Joy	Вертикальная ось джойстика
+Space	Пробел
+LeftControl	Левый Ctrl
+RightControl	Правый Ctrl
+LeftShift	Левый Shift
+RightShift	Правый Shift
+LeftAlt	Левый Alt
+RightAlt	Правый Alt
+Mouse0	ЛКМ
+Mouse1	ПКМ
+Mouse2	СКМ
+Mouse3	Кнопка мыши 4
+Mouse4	Кнопка мыши 5
+Mouse X +	Мышь X +
+Mouse X -	Мышь X -
+Mouse Y +	Мышь Y +
+Mouse Y -	Мышь Y -
+UpArrow	Стрелка вверх
+DownArrow	Стрелка вниз
+LeftArrow	Стрелка влево
+RightArrow	Стрелка вправо
+Play cards to gain the upper hand and face off against your enemy in battle. Strategically deploy and move your army to conquer the world!	Разыгрывайте карты, чтобы получить преимущество над противником в бою. Стратегически размещайте и перемещайте войска, чтобы завоевать мир!
+Play through 9 rounds of increasingly difficult battles. Choose wisely between new weapons, extra vehicles or reinforcements as you prepare for the final showdown.\n\nNo arcade session plays quite the same so good luck out there!	Пройдите 9 раундов сражений с возрастающей сложностью. Готовясь к финальному бою, выбирайте новое оружие, дополнительную технику или подкрепления.\n\nКаждая аркадная игра уникальна. Удачи на поле боя!
+TALON team plants explosives on the airstrip platform, but just when they are done they are attacked.\n\nMeanwhile the Eagle soldiers are waiting for the platform to detonate, unable to communicate with TALON. Suddenly, a big explosion tears the airstrip in two and assault force starts their attack on the citadel...	Группа КОГОТЬ устанавливает взрывчатку на платформе взлётной полосы, но сразу после завершения задания подвергается атаке.\n\nТем временем бойцы Орлов ждут взрыва платформы и не могут связаться с КОГОТЬ. Внезапно мощный взрыв разрывает полосу надвое, и штурмовая группа начинает наступление на цитадель...
+The soldiers approach the rubble at the far end of the hangar. What do they find??? You'll have to wait until the cutscene is done :)\n\nThanks for trying out this mission! It's still a WIP so expect things to be polished up over time!	Солдаты подходят к завалу в дальнем конце ангара. Что они там найдут? Придётся дождаться завершения ролика :)\n\nСпасибо, что попробовали эту миссию! Она ещё в разработке, поэтому со временем всё будет доработано.
+<color="orange">Low</color> chance of victory	<color="orange">Низкая</color> вероятность победы
+She is full of gas and ready to go sir!	Топливный бак полон, готовы выдвигаться, сэр!
+No map descriptor was found with that name. Please try another name, or select a map from the list.\n\nEntered name:	Описание карты с таким именем не найдено. Попробуйте другое имя или выберите карту из списка.\n\nВведённое имя:
+Unable to load image file.	Не удалось загрузить изображение.
+# Built-in dialogue
+<team=teamf>, the mission is go.	<team=teamf>, операция началась.
+<team=teamf>, the mission is go. Today's operation is supported by a recon operator.	<team=teamf>, операция началась. Сегодня нас поддерживает разведчик.
+EYES, do you read?	ГЛАЗА, как слышно?
+I'm in position with eyes on <team=teamf>.	Я на позиции, наблюдаю за <team=teamf>.
+Great!\nEYES will be relaying enemy movement.	Отлично!\nГЛАЗА будет сообщать о перемещениях противника.
+That should give you an edge today.	Сегодня это даст вам преимущество.
+Good luck team!	Удачи, бойцы!
+Move swiftly and quietly.	Двигайтесь быстро и тихо.
+Great job, keep it up!	Отличная работа, так держать!
+Nice one team!	Молодцы, бойцы!
+Keep it up, <team=teamf>!	Так держать, <team=teamf>!
+You can do it, <team=teamf>!	Вы справитесь, <team=teamf>!
+Keep your heads down!	Не высовывайтесь!
+HQ copies all.	Штаб принял.
+The area is clear!	Территория чиста!
+Area secured.	Территория под контролем.
+Enemy patrol has been neutralized!	Вражеский патруль нейтрализован!
+Enemy patrol is no more.	Вражеского патруля больше нет.
+We neutralized an enemy patrol.	Мы ликвидировали вражеский патруль.
+Enemy Man, 200 meters, front!	Противник, 200 метров, прямо по курсу!
+All objectives completed!	Все задачи выполнены!
+Excellent work <team=teamf>, stand by for exfil!	Отличная работа, <team=teamf>, готовьтесь к эвакуации!
+Splendid, that seems to be everything taken care of.	Превосходно, похоже, все задачи выполнены.
+Stand by for exfil...	Ожидайте эвакуации...
+No... Dammit!\nFall back <team=teamf>, we need to regroup!	Нет... Чёрт!\nОтступайте, <team=teamf>, нужно перегруппироваться!
+Stand your ground soldiers, we need to finish this fight.	Держите позиции, бойцы, нужно закончить бой.
+<team=teamf>? Come in <team=teamf>...\nAre you still there?	<team=teamf>? Ответьте, <team=teamf>...\nВы ещё там?
+TALON? Come in TALON...\nTAAAALOOOOOOOOOON!	КОГОТЬ? Ответьте, КОГОТЬ...\nКОООООГОТЬ!
+...\nI should never have sent them in.	...\nМне не стоило отправлять их туда.
+Explosive planted, get clear!	Заряд установлен, отойдите!
+Get ready for some fireworks!	Готовьтесь к фейерверку!
+Get out of there it's gonna blow!	Убирайтесь оттуда, сейчас рванёт!
+Eyes on enemy patrol heading your way.	Вижу вражеский патруль, он направляется к вам.
+Lay low, you've got an incoming patrol.	Не высовывайтесь, к вам приближается патруль.
+Get to cover, you've got an incoming enemy patrol.	В укрытие, к вам приближается вражеский патруль.
+HQ, <team=teamf> is on board. Leaving the danger zone now!	Штаб, <team=teamf> на борту. Покидаем опасную зону!
+Excellent work <team=teamf>!	Отличная работа, <team=teamf>!
+Team is on board, returning to base!	Группа на борту, возвращаемся на базу!
+The Airstrip has been destroyed! Begin the assault by taking the west and east bunkers!	Полоса разрушена! Начните штурм с захвата западного и восточного бункеров!
+The Ravens don't know we're coming, but keep an eye out for smaller patrols.	Вороны не знают о нашем приближении, но следите за небольшими патрулями.
+As soon as the runway falls, I will signal the attack. No need for radio contact.	Как только полоса рухнет, я подам сигнал к атаке. Радиосвязь не нужна.
+Major, the assault force is standing by, ready to attack the Citadel.	Майор, штурмовая группа наготове и готова атаковать цитадель.
+Focus on taking the east bunker, we need to capture it before we can attack the citadel.	Сосредоточьтесь на восточном бункере. Его нужно захватить прежде, чем атаковать цитадель.
+Let's focus our attention on the western front before we attack the citadel.	Прежде чем атаковать цитадель, займёмся западным фронтом.
+Great work, we have captured the western bunker!	Отличная работа, западный бункер захвачен!
+We have taken the east bunker!	Мы захватили восточный бункер!
+We now control both bunkers!	Оба бункера под нашим контролем!
+Let's continue the attack and take that citadel!	Продолжим атаку и возьмём цитадель!
+Watch out, there are still Ravens inside the bunkers.	Осторожно, в бункерах ещё есть Вороны.
+We've got lots of Ravens up ahead!	Впереди много Воронов!
+Follow me! Let's go around the enemy.	За мной! Обойдём противника.
+Take out one, I'll take the other.	Устрани одного, я займусь вторым.
+Take this!	Держи!
+You only need to hold out until we breach the walls.	Нужно продержаться, пока мы не пробьём стены.
+We need to breach the front gate to gain access. Do you copy?	Нужно прорваться через главные ворота. Как слышно?
+We copy, I'm sending a Mudskipper to breach the gate. Hold your position.	Принято, отправляю Mudskipper для прорыва ворот. Держите позиции.
+The gate is secure!	Ворота под контролем!
+We are in position, but we need a squad to stack up by the gate.	Мы на позиции, но нужен отряд у ворот.
+We are in position.\nGet ready to breach!	Мы на позиции.\nГотовьтесь к прорыву!
+Get ready to breach!	Готовьтесь к прорыву!
+We captured the courtyard. Let's clear out the last of the Ravens!	Мы захватили двор. Устраним оставшихся Воронов!
+Command - The courtyard is secure, but there are still no signs of TALON.	Командование, двор под контролем, но КОГОТЬ всё ещё не обнаружен.
+Command - We cannot get into the hangar, all entrances are blocked.	Командование, не можем попасть в ангар, все входы заблокированы.
+Come in, command...	Командование, ответьте...
+Someone must be jamming our frequencies...	Кто-то, должно быть, глушит наши частоты...
+Sorry boss, I'm only getting static on the comms.	Извините, командир, в эфире только помехи.
+Dammit, no response.\nLet's try to find a way into the underground hangar, TALON might be taking cover down there...	Чёрт, ответа нет.\nПопробуем пробраться в подземный ангар. Возможно, КОГОТЬ укрылся там...
+Boss, I recommend we go through the underground hangar.	Командир, предлагаю пройти через подземный ангар.
+I have a target behind the doorway. Waiting for you Boss.	За дверным проёмом вижу цель. Жду вашего приказа, командир.
+TALON is counting on you!\nLet's get up there and get them home.	КОГОТЬ рассчитывает на вас!\nДоберёмся туда и вернём их домой.
+Take us out, Pilot!	Пилот, выводи нас отсюда!
+We'll be there...	Мы будем там...
+Commander, sit tight. We are sending in the General's personal Advisor with a special delivery.	Командир, оставайтесь на месте. Мы направляем личного советника генерала со специальным грузом.
+After recovering the crashed UFO ship you found, our R&D division have been busy developing a new type of weapon.	После обнаружения разбившегося НЛО наш научно-исследовательский отдел занялся разработкой нового типа оружия.
+Sergeant, bring us the prototype!	Сержант, принесите прототип!
+Here's the weapon, Ma'am!	Вот оружие, мэм!
+Commander! This is the prototype Railgun we want you to test.	Командир! Это прототип рельсотрона, который вам предстоит испытать.
+The Railgun fires an Armor Piercing Sabot round at an extremely high muzzle velocity. You do not want to be on the receiving end of this gun!	Рельсотрон стреляет бронебойным подкалиберным снарядом с чрезвычайно высокой начальной скоростью. Не хотелось бы попасть под его огонь!
+The kinetic energy of the weapon is enough to knock a hole in any armor - terrestial or otherwise.	Кинетической энергии оружия достаточно, чтобы пробить любую броню — земную или иную.
+This really is a brilliant piece!	Это действительно блестящее изобретение!
+As you just saw, this new weapon is capable of taking down the UFO threat, but it needs more field testing.	Как вы убедились, новое оружие способно уничтожать НЛО, но требуются дополнительные полевые испытания.
+This is where you come in, Commander.	Здесь и понадобится ваша помощь, командир.
+HQ's orders is to only use this weapon against UFO targets.	Штаб приказал использовать оружие только против НЛО.
+Of course, it should be a very effective weapon against any... Conventional target too.	Конечно, оно должно быть весьма эффективным против любой... обычной цели.
+And keep that weapon safe, commander! It's one of a kind. Don't let it fall into enemy hands!	Берегите это оружие, командир! Оно уникально. Не дайте ему попасть в руки врага!
+Great meeting you, Commander!	Рада знакомству, командир!
+Good luck Commander! I think we'll be seeing more of each other soon!	Удачи, командир! Думаю, мы скоро снова увидимся.
+Yes ma'am!	Так точно, мэм!
+Ah, I love this fresh breeze! Reminds me of simpler times.	Ах, как я люблю этот свежий ветерок! Напоминает о более простых временах.
+All these constant battles sure are wearing me out.	Эти бесконечные сражения меня порядком утомили.
+I could use a nice getaway. Just me and the buds at the beach.	Мне бы не помешал отдых. Я и друзья на пляже.
+Me? I would rather go fishing.	Я? Я лучше порыбачу.
+Hey, hold up for a second!	Эй, погоди минутку!
+Hold it for just a moment would you!	Погоди-ка минутку!
+Where did you come from? And what is that uniform?	Откуда ты пришёл? И что это за форма?
+Is that the latest tractor model?	Это последняя модель трактора?
+The one with a 390 horsepower engine producing 2500 plus newton meters of torque?	Та самая, с двигателем мощностью 390 лошадиных сил и крутящим моментом свыше 2500 Н·м?
+I wish I could give it a test drive.	Хотел бы я на нём прокатиться.
+The enemy is deploying tractors now? War never changes...	Враг теперь использует тракторы? Война никогда не меняется...
+Now that's some fine fertile soil next to the windmill. I wonder what could be planted here?	Какая плодородная почва рядом с ветряной мельницей. Интересно, что здесь можно посадить?
+I think I saw you planting some seeds. If only we could jump through time and see the fruit of our labor.	Кажется, я видел, как ты сажал семена. Вот бы перенестись в будущее и увидеть плоды наших трудов.
+I think you dropped something... Here you go!	Кажется, ты что-то обронил... Держи!
+That must be yours. Gotta say, the resemblance is uncanny!	Должно быть, это твоё. Надо сказать, сходство поразительное!
+We have managed to push them back to the Farm, follow me!	Нам удалось оттеснить их к ферме. За мной!
+Phew, we did it! The farm is ours!	Уф, получилось! Ферма наша!
+Thanks for your help taking back the farm!	Спасибо, что помог вернуть ферму!
+This farm is ours! We'll always keep coming back for it.	Эта ферма наша! Мы всегда будем возвращаться за ней.
+Good to see you back here! We're once again fighting <team=teame> up by the farm and wouldn't mind a hand!	Рад снова тебя видеть! Мы опять сражаемся с <team=teame> у фермы и не отказались бы от помощи!
+If you're here to help us battle <team=teame> we'll gladly accept your aid!	Если ты пришёл помочь в борьбе с <team=teame>, мы с радостью примем помощь!
+Wait, we're not on the same side! Forget I said anything!	Погоди, мы же на разных сторонах! Забудь, что я сказал!
+A detective? Are you here to investigate the strange lights?	Детектив? Ты здесь расследуешь загадочные огни?
+Strange lights, that's all they keep talking about.	Загадочные огни — только об этом они и говорят.
+Wow that is a very shiny badge you got there! You're a detective huh?	Ух ты, какой блестящий значок! Ты детектив, да?
+What are you doing? That badge is not going to stop me from attacking you!	Что ты делаешь? Твой значок не помешает мне атаковать!
+You're that detective? <pose={gruntf grin}>Man, am I glad to find you!	Ты тот самый детектив? <pose={gruntf grin}>Как же я рад тебя найти!
+That badge...<pose={gruntf grin}> You seem like the type to know what's going on around here.	Этот значок...<pose={gruntf grin}> Похоже, ты знаешь, что здесь происходит.
+You know, I'm something of a gumshoe myself. Just last night I caught a whisper of some grunts discussing a faraway mine shaft.	Знаешь, я и сам немного сыщик. Только прошлой ночью подслушал, как бойцы обсуждали далёкую шахту.
+I think I saw a shadowy figure at the top of the hill...	Кажется, я видел тёмную фигуру на вершине холма...
+I think I saw something last night, but as soon as the rest of the company arrived it was gone.	Кажется, прошлой ночью я что-то видел, но когда подошли остальные, оно исчезло.
+I think you'll have a better chance of spotting it if you return on a calm night.	Думаю, у тебя будет больше шансов увидеть это, если вернёшься тихой ночью.
+That shadow. Something is not right...	Эта тень. Что-то не так...
+Someone like you ought to check out the woods next to that that air base over by the citadel.	Такому, как ты, стоит осмотреть лес рядом с авиабазой у цитадели.
+Word is, if you go there alone at night you can see strange lights dancing between the trees...	Говорят, если пойти туда одному ночью, можно увидеть странные огни, пляшущие между деревьями...
+Do let me know if you're able to suss this out, will ya?	Дай знать, если сможешь разобраться, ладно?
+A couple of grunts have been trying to get that old mineshaft open. Appearently they've almost managed to get through the door...	Пара бойцов пыталась открыть старую шахту. Похоже, им почти удалось пробраться через дверь...
+I say someone ought to stop them, something tells me that place is sealed for a good reason!	Кто-то должен их остановить. Чую, это место закрыли неспроста!
+Yeah right. Like a computer terminal is going to keep me out.	Ага, конечно. Как будто компьютерный терминал способен меня остановить.
+I bet if I give it a kick, that bunker will open right up!	Спорим, если я пну дверь, бункер сразу откроется!
+You got that mineshaft door open?<pause=1> Don't tell me you've gone down there.	Ты открыл дверь шахты?<pause=1> Только не говори, что спускался туда.
+That place gives me the heebie-jeebies...	От этого места у меня мурашки...
+And it's quite dark down there...	И там довольно темно...
+And there's a weird smell...	И странно пахнет...
+Come to think of it, I ought to stay right here. Let me know what you find down that bunker.	Если подумать, мне стоит остаться здесь. Расскажи, что найдёшь в бункере.
+On second thought... That descent looks a bit steep.	Хотя... Спуск выглядит довольно крутым.
+I have an overwhelming urge to climb that thing<pose={gruntf frown}> but I'm scared of heights...	Мне очень хочется на это взобраться<pose={gruntf frown}>, но я боюсь высоты...
+Don't tell anyone, but I'm just taking a quick little nap! <pose={gruntf grin}>	Никому не говори, но я просто решил немного вздремнуть! <pose={gruntf grin}>
+Man... I just want to go fishing. <pause=2><pose={grunte grin}>Maybe one day!	Эх... Я просто хочу порыбачить. <pause=2><pose={grunte grin}>Может, когда-нибудь!
+The moment I respawn, you're done for! <pose={grunte frown}>	Как только возрожусь, тебе конец! <pose={grunte frown}>
+Are you a volleyball player? Of course you are! We could use someone like you who knows their way around the court.	Ты волейболист? Конечно! Нам нужен кто-то, кто знает, как играть на площадке.
+You see, we're planning a tournament, and we're going to smash the competition!	Мы планируем турнир и собираемся разгромить соперников!
+You wouldn't mind helping us getting things ready for the big day would you?	Не хочешь помочь нам подготовиться к важному дню?
+I don't play nice with sandy beaches.<pose={gruntf frown}> You see, I get sand in my eyes when returning the ball.	Я плохо играю на песчаных пляжах.<pose={gruntf frown}> Когда отбиваю мяч, песок попадает в глаза.
+It has been quite the conundrum in my career, and has lost me many a game.	Это настоящая проблема в моей карьере, из-за неё я проиграл немало игр.
+So we can't play on any old sandy beach. <pose={gruntf frown}>That means you'll have to get creative!	Поэтому нам не подойдёт любой песчаный пляж. <pose={gruntf frown}>Придётся проявить изобретательность!
+You need to scout out a suitable beach with some mud and pebbles for the team. Then we'll be unstoppable!	Найди для команды подходящий пляж с грязью и галькой. Тогда нас будет не остановить!
+For starters we need a net, something to mark the court, a parasol for cooling down between matches.	Для начала нужны сетка, разметка площадки и зонт от солнца между матчами.
+Of course, we need someone to keep track of the score. And seats for the audience.	Конечно, нужен кто-то, кто будет вести счёт. И места для зрителей.
+And we can't forget about the refreshments. Let's get a mini-fridge to keep everything cool and fresh.	И не забудем напитки. Возьмём мини-холодильник, чтобы всё оставалось свежим и прохладным.
+That settles it, we are getting a team together!	Решено, собираем команду!
+Let me know when we're ready for the game!	Сообщи, когда всё будет готово к игре!
+I have so much sand in my boots. Oh nooo!	У меня в ботинках столько песка. О нет!
+Now I have sand in my pants. NOOO!!	Теперь песок и в штанах. НЕЕЕТ!!
+OH!<pause=0.5><pose={gruntf grin}> I almost forgot...	ОЙ!<pause=0.5><pose={gruntf grin}> Чуть не забыл...
+So long!	До встречи!
+- amount lost troops	- потерянные войска
+Add blue 1	Добавить синих 1
+Add blue 2	Добавить синих 2
+Add blue 3	Добавить синих 3
+Add red 1	Добавить красных 1
+Add red 2	Добавить красных 2
+Add red 3	Добавить красных 3
+Gamestate	Состояние игры
+Give Level Bonus	Выдать бонус уровня
+Give money 100	Выдать 100 денег
+Lose money 100	Потерять 100 денег
+Shop stuff	Товары магазина
+Unlocked a cool shop	Открыт магазин
+VS	ПРОТИВ
+Starting Map	Запуск карты
+Unpacking Data	Распаковка данных
+Ammo Bag	Сумка с боеприпасами
+Medic Bag	Аптечка
+Frag	Осколочная граната
+Grenade	Граната
+Smoke Grenade	Дымовая граната
+Wrench	Гаечный ключ
+Sabre	Сабля
+Dagger	Кинжал
+Squad Leader Kit	Набор командира
+Grenade Launcher	Гранатомёт
+HMG	Крупнокалиберный пулемёт
+Railgun	Рельсотрон
+Railgun (Unpowered)	Рельсотрон (без питания)
+Resistance Sword	Меч сопротивления
+Secret Weapon	Секретное оружие
+Witch Wand	Ведьмина палочка
+Cool Mode	Режим охлаждения
+Airbase	Авиабаза
+Airport	Аэропорт
+Airstrip	Взлётная полоса
+Backside	Тыл
+Base	База
+Beach	Пляж
+Blue Base	Синяя база
+Blue Gate	Синие ворота
+Bluff	Утёс
+Bridge	Мост
+Bridge L	Левый мост
+Bridge R	Правый мост
+Bunker	Бункер
+Car Park	Стоянка
+Carrier	Авианосец
+Cave	Пещера
+Checkpoint	Контрольный пункт
+Cliff	Обрыв
+Courtyard	Двор
+Dam	Плотина
+Depot	Склад
+Drill Site	Буровая
+East	Восток
+East Bridge	Восточный мост
+East Bunker	Восточный бункер
+East Outpost	Восточный аванпост
+Farm	Ферма
+Forge	Кузница
+Fort	Форт
+Fortress	Крепость
+Hangar	Ангар
+Harbor	Гавань
+Lab	Лаборатория
+Landing	Место высадки
+Lighthouse	Маяк
+Marsh	Болото
+Mouth	Устье
+Net	Сетка
+North Hill	Северный холм
+Oasis	Оазис
+Outpost	Аванпост
+Overlook	Смотровая площадка
+Power Station	Электростанция
+Quarry	Карьер
+Red Base	Красная база
+Red Gate	Красные ворота
+Reef	Риф
+Ruins	Руины
+Sawmill	Лесопилка
+Settlement	Поселение
+Ship Base	Нижняя палуба
+Ship Top	Верхняя палуба
+South Hill	Южный холм
+Spring	Источник
+Top	Верх
+Town	Город
+Village	Деревня
+Village Gate	Ворота деревни
+Wall	Стена
+West	Запад
+West Bridge	Западный мост
+West Bunker	Западный бункер
+West Outpost	Западный аванпост
+# Filter options, team presets and scripted mission objectives
+Clear filter	Сбросить фильтр
+Mod	Мод
+Rarity	Редкость
+Unknown	Неизвестно
+Unknown team	Неизвестная команда
+Default Eagle	Стандартный Орёл
+Default Raven	Стандартный Ворон
+Eagle (Modified)	Орёл (изменено)
+Raven (Modified)	Ворон (изменено)
+Show Objectives	Показать задачи
+Remain Undetected	Оставаться незамеченным
+Infiltrate Citadel	Проникнуть в цитадель
+Sabotage Platform	Подорвать платформу
+Capture West Bunker	Захватить западный бункер
+Capture East Bunker	Захватить восточный бункер
+Capture Courtyard	Захватить внутренний двор
+Clear Courtyard	Зачистить внутренний двор
+Wait for Mudskipper	Дождаться Mudskipper
+Stack Up for Breach	Собраться для прорыва
+Investigate Hangar Door	Осмотреть дверь ангара
+Find Talon	Найти отряд «Коготь»
+Activate Elevator	Активировать лифт
+Flip	Перевернуть
+Climb	Взобраться
+Rick	Рик
+Talon	Коготь
+Talon-1	Коготь-1
+Talon-2	Коготь-2
+Talon-3	Коготь-3
+Eyes	Глаза
+Earbuds	Наушники
+Grunt	Боец
+Duck	Утка
+Penguin	Пингвин
+Sparrow	Воробей
+Crow	Ворона
+Custom Color	Свой цвет
+<color=#FF6B6B>C</color><color=#FFA95B>U</color><color=#FFE066>S</color><color=#6BCB77>T</color><color=#4D96FF>O</color><color=#A66DD4>M</color> <color=#FF6B6B>C</color><color=#FFE066>O</color><color=#6BCB77>L</color><color=#4D96FF>O</color><color=#A66DD4>R</color>	<color=#FF6B6B>С</color><color=#FFA95B>В</color><color=#FFE066>О</color><color=#6BCB77>Й</color> <color=#FF6B6B>Ц</color><color=#FFE066>В</color><color=#6BCB77>Е</color><color=#4D96FF>Т</color>
+
+

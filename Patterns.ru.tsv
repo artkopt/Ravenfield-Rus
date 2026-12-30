@@ -1,0 +1,69 @@
+# Anchored UI patterns. TAB separates regex, replacement and optional capture rules (1:text,2:team).
+^LOADING (.+)$	ЗАГРУЗКА: $1
+^Loading scene (.+)$	Загрузка сцены $1
+^Requires at least: (\d+) active maps$	Требуется карт: не менее $1
+^Suggested map count: (\d+)$	Рекомендуемое число карт: $1
+^Required map count: (\d+)$	Необходимое число карт: $1
+^Continue from save: (.+)$	Продолжить с сохранения: $1
+^BOT AMOUNT: (.+)$	ЧИСЛО БОТОВ: $1	1:team
+^EDIT (.+)$	НАСТРОИТЬ: $1	1:team
+^MOD: (.+)$	МОД: $1
+^AUTHOR OF MOD: (.+)$	АВТОР МОДА: $1
+^TYPE: (.+)$	ТИП: $1
+^SPAWNING AT (.+) IN (.+)$	ТОЧКА: $1 — ВОЗРОЖДЕНИЕ ЧЕРЕЗ $2	1:text
+^SPAWNING IN (.+)$	ПОЯВЛЕНИЕ ЧЕРЕЗ $1
+^STARTS IN (\d+)$	НАЧАЛО ЧЕРЕЗ $1
+^DOMINATION STARTS IN (.+)$	ДОМИНИРОВАНИЕ НАЧНЁТСЯ ЧЕРЕЗ $1
+^UNLOCK IN (.+)$	РАЗБЛОКИРОВКА ЧЕРЕЗ $1
+^(.+) LOST A BATTALION$	ПОТЕРЯ БАТАЛЬОНА: $1	1:team
+^(.+) IS DOMINATING$	ДОМИНИРУЕТ: $1	1:team
+^(.+) CAPTURED (.+)$	ЗАХВАТ: $2 — $1	1:team,2:text
+^(.+) POINTS MORE THAN THE ENEMY TO WIN$	$1 ОЧКОВ ПРЕИМУЩЕСТВА ДЛЯ ПОБЕДЫ
+^SCORE (.+)$	СЧЁТ $1
+^KILLED BY (.+)$	УБИТ: $1
+^KILLED (.+)$	УБИТ: $1
+^DESTROYED (.+)$	УНИЧТОЖЕНО: $1
+^DISABLED (.+)$	ВЫВЕДЕНО ИЗ СТРОЯ: $1
+^ATTACK (.+)$	АТАКА: $1	1:text
+^Destroy Ammo Crates (.+)$	Уничтожить ящики с боеприпасами $1
+^Destroy (.+)$	Уничтожить $1	1:text
+^(.+): PLANT EXPLOSIVE \((.+)s\)$	$1: УСТАНОВИТЬ ЗАРЯД ($2 с)	1:text
+^PLANT EXPLOSIVE \((.+)s\)$	УСТАНОВИТЬ ЗАРЯД ($1 с)
+^NIGHT VISION \((.+)\)$	НОЧНОЕ ВИДЕНИЕ ($1)
+^ROUND (\d+)$	РАУНД $1
+^WAVE (\d+): (.+)$	ВОЛНА $1: $2
+^WAVES CLEARED - ([^\n]+)\n\nSKELETONS PURGED - ([^\n]+)\nPURGED BY YOU - ([^\n]+)\n\n\nPRESS ENTER TO TRY AGAIN!$	ВОЛН ПРОЙДЕНО — $1\n\nСКЕЛЕТОВ УНИЧТОЖЕНО — $2\nВАМИ УНИЧТОЖЕНО — $3\n\n\nНАЖМИТЕ ENTER, ЧТОБЫ ПОВТОРИТЬ!
+^POINTS CONTROLLED (.+)$	ТОЧЕК ПОД КОНТРОЛЕМ $1
+^KILLS (.+)$	УБИЙСТВА $1
+^LONGEST KILLSTREAK (.+)$	ЛУЧШАЯ СЕРИЯ УБИЙСТВ $1
+^VEHICLES DESTROYED:\nGROUND (.+)\nNAVAL (.+)\nAERIAL (.+)$	ТЕХНИКИ УНИЧТОЖЕНО:\nНАЗЕМНОЙ $1\nВОДНОЙ $2\nВОЗДУШНОЙ $3
+^REROLL (.+)$	ОБНОВИТЬ $1
+^Number of problems: (\d+)$	Число проблем: $1
+^Connected to Steam as (.+)$	Подключено к Steam как $1
+^Last Saved: (.+)$	Последнее сохранение: $1
+^Group (\d+)$	Группа $1
+^Ravenfield build (.+), Engine Version (.+), BuildGUID (.+)$	Сборка Ravenfield $1, версия движка $2, GUID сборки $3
+^EARLY ACCESS BUILD (.+)$	СБОРКА РАННЕГО ДОСТУПА $1
+^Version (.+)$	Версия $1
+^Joy Axis (\d+)$	Ось джойстика $1
+^Joy Button (\d+)$	Кнопка джойстика $1
+^Vehicle Seat (\d+)$	Место в технике $1
+^Weapon (\d+)$	Оружие $1
+^(.+) is clear!$	$1 чисто!	1:text
+^All targets neutralized at (.+)\.$	Все цели в районе $1 нейтрализованы.	1:text
+^I see targets at (.+)\.$	Вижу цели в районе $1.	1:text
+^I've got movement over at (.+)\.$	Замечено движение в районе $1.	1:text
+^Targets spotted at (.+)\.$	Цели обнаружены в районе $1.	1:text
+^Looking at (.+), got multiple targets\.$	Наблюдаю за $1, вижу несколько целей.	1:text
+^Eyes on targets, (.+)\.$	Вижу цели, $1.	1:text
+^(\d+) seconds to detonation\.\.\.$	До взрыва $1 с...
+^You have an inbound (.+)\.$	К вам приближается $1.	1:text
+^Eyes open, a nearby (.+) is patrolling the area\.$	Смотрите в оба, поблизости патрулирует $1.	1:text
+^Stay low, eyes on incoming (.+)\.$	Не высовывайтесь, приближается $1.	1:text
+^Heads up, you have an incoming (.+)\.$	Внимание, к вам приближается $1.	1:text
+^I'm seeing an inbound (.+)\. Better stay out of it's search area!$	Вижу приближение $1. Не попадайте в зону поиска!	1:text
+^Incoming (.+), looks like it's heading for that flare!$	Приближается $1, похоже, направляется к сигнальной ракете!	1:text
+^The enemy squad at (.+) are leaving their posts\.$	Вражеский отряд в районе $1 покидает позиции.	1:text
+^I see enemy soldier leaving (.+), they are looking for you\.$	Вижу, как вражеский боец покидает $1. Они ищут вас.	1:text
+^([0-9.]+)\s*m$	$1 м
+
