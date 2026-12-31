@@ -1,28 +1,16 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>netstandard2.1</TargetFramework>
-    <LangVersion>7.3</LangVersion>
-    <AssemblyName>Ravenfield-Rus</AssemblyName>
-    <RootNamespace>RavenfieldRus</RootNamespace>
-    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
-    <NoStdLib>true</NoStdLib>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>Ravenfield-Rus.Build</AssemblyName>
+    <RootNamespace>RavenfieldRus.Build</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Nullable>enable</Nullable>
     <Deterministic>true</Deterministic>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
-    <OutputPath>artifacts\$(Configuration)\</OutputPath>
-    <RavenfieldDir Condition="'$(RavenfieldDir)' == ''">D:\Games\SteamLibrary\steamapps\common\Ravenfield</RavenfieldDir>
-    <ManagedDir>$(RavenfieldDir)\ravenfield_Data\Managed</ManagedDir>
-    <BepInExDir>$(RavenfieldDir)\BepInEx\core</BepInExDir>
+    <OutputPath>artifacts\BuildTools\$(Configuration)\</OutputPath>
   </PropertyGroup>
   <ItemGroup>
-    <GameAssembly Include="$(ManagedDir)\mscorlib.dll;$(ManagedDir)\System.dll;$(ManagedDir)\System.Core.dll;$(ManagedDir)\netstandard.dll;$(ManagedDir)\UnityEngine.dll;$(ManagedDir)\UnityEngine.CoreModule.dll;$(ManagedDir)\UnityEngine.TextRenderingModule.dll;$(ManagedDir)\UnityEngine.TextCoreModule.dll;$(ManagedDir)\UnityEngine.UIModule.dll;$(ManagedDir)\UnityEngine.UI.dll;$(ManagedDir)\Unity.TextMeshPro.dll;$(BepInExDir)\BepInEx.dll;$(BepInExDir)\0Harmony.dll" />
-    <Reference Include="@(GameAssembly)">
-      <Private>false</Private>
-    </Reference>
-    <EmbeddedResource Include="Translations.ru.tsv" LogicalName="Translations.ru.tsv" WithCulture="false" />
-    <EmbeddedResource Include="Patterns.ru.tsv" LogicalName="Patterns.ru.tsv" WithCulture="false" />
+    <Compile Include="Workshop\Build\Program.cs" />
   </ItemGroup>
-  <Target Name="CheckGameReferences" BeforeTargets="ResolveAssemblyReferences">
-    <Error Condition="!Exists('%(GameAssembly.Identity)')" Text="Required Ravenfield/BepInEx assembly missing: %(GameAssembly.Identity). Set RavenfieldDir to the game directory." />
-  </Target>
 </Project>
-
